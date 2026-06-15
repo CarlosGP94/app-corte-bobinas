@@ -1,0 +1,116 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Libre+Barcode+39&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      @page {
+        size: auto;
+        margin: 0;
+      }
+      html,
+      body {
+        height: 98vh;
+        width: 100%;
+        margin: 0;
+        padding: 0mm;
+        background-color: #ffffff;
+      }
+      .label-card {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        color: #000000;
+        font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      }
+      .label-row {
+        width: 100%;
+        display: flex;
+        margin-bottom: 1px;
+        font-size: 13pt;
+      }
+      .label-key {
+        font-weight: bold;
+        margin-right: 7px;
+      }
+      .label-value {
+        font-weight: bold;
+      }
+      .label-lote-title {
+        font-weight: bold;
+        font-size: 13pt;
+        margin-bottom: 3px;
+      }
+      .label-lote-code {
+        font-size: 15pt;
+        font-weight: bold;
+        letter-spacing: 0.5px;
+      }
+
+      .label-barcode-real {
+        font-family: 'Libre Barcode 39', sans-serif;
+        font-size: 30pt; /* Mantiene la altura deseada */
+        line-height: 1;
+        margin-top: 5px;
+        display: inline-block;
+        transform: scaleX(0.7);
+        transform-origin: left center;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="label-barcode-container">
+      <div class="label-barcode-real">${loteParaCodigo}</div>
+    </div>
+
+    <div class="label-card">
+      <div class="label-row">
+        <div class="label-key">Fecha:</div>
+        <div class="label-value">15/06/2026</div>
+      </div>
+
+      <div class="label-row">
+        <div class="label-key">Calidad:</div>
+        <div class="label-value">Negra</div>
+      </div>
+
+      <div class="label-row">
+        <div class="label-key">Proveedor:</div>
+        <div class="label-value">HOA PAT</div>
+      </div>
+
+      <div class="label-row">
+        <div class="label-key">Ancho (mm):</div>
+        <div class="label-value">377</div>
+      </div>
+
+      <div class="label-row">
+        <div class="label-key">Espesor (mm):</div>
+        <div class="label-value">4</div>
+      </div>
+
+      <div class="label-row">
+        <div class="label-key">Peso (Tn):</div>
+        <div class="label-value">6</div>
+      </div>
+
+      <div class="label-row">
+        <div class="label-key">N├║mero de fleje:</div>
+        <div class="label-value">5</div>
+      </div>
+
+      <div class="label-lote-block">
+        <div class="label-lote-title">Lote de fabricaci├│n:</div>
+        <div class="label-lote-code">CL150626M4-U</div>
+      </div>
+
+      <div class="label-barcode-container">
+        <div class="label-barcode-real">*CL150626M4-U*</div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -102,6 +102,7 @@ export const listarBobinasCortadasService = async (planCorteId) => {
         bobinas_cortadas.espesor_final,
         bobinas_cortadas.peso_real,
         bobinas_cortadas.creado,
+        bobina.concepto AS bobina_concepto,
         plan_corte_tbl.id AS plan_corte,
         operario.nombre AS operario_nombre,
         operario.apellido1 AS operario_apellido1,

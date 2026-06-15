@@ -42,7 +42,7 @@ const buildEtiquetaHtmlIndividual = (etiqueta = {}) => {
         height: 98vh;
         width: 100%;
         margin: 0;
-        padding: 1mm;
+        padding: 0mm;
         background-color: #ffffff;
       }
       .label-card {
@@ -55,8 +55,8 @@ const buildEtiquetaHtmlIndividual = (etiqueta = {}) => {
       .label-row {
         width: 100%;
         display: flex;
-        margin-bottom: 5px;
-        font-size: 14pt;
+        margin-bottom: 3px;
+        font-size: 13pt;
       }
       .label-key {
         font-weight: bold;
@@ -67,22 +67,23 @@ const buildEtiquetaHtmlIndividual = (etiqueta = {}) => {
       }
       .label-lote-title {
         font-weight: bold;
-        font-size: 14pt;
+        font-size: 13pt;
         margin-bottom: 3px;
       }
       .label-lote-code {
-        font-size: 16pt;
+        font-size: 15pt;
         font-weight: bold;
         letter-spacing: 0.5px;
       }
 
-      /* --- CÔö£├┤DIGO DE BARRAS REAL --- */
       .label-barcode-real {
-        font-family: "Libre Barcode 39", sans-serif;
-        font-size: 30pt; /* Ajusta el tamaÔö£ÔûÆo para controlar el alto y ancho de las barras */
+        font-family: 'Libre Barcode 39', sans-serif;
+        font-size: 30pt; /* Mantiene la altura deseada */
         line-height: 1;
         margin-top: 5px;
         display: inline-block;
+        transform: scaleX(0.7);
+        transform-origin: left center;
       }
     </style>
       </head>

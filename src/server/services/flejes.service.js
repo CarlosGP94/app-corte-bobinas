@@ -16,7 +16,7 @@ export const listarFlejesPorPlanService = async (payload) => {
     }
 
     const query = `
-      SELECT fpc.*, f.concepto, f.calidad_id, tc.nombre AS calidad, f.espesor, f.ancho, f.fleje_id
+      SELECT fpc.*, f.concepto, f.calidad_id, tc.nombre AS calidad, f.espesor, f.ancho
       FROM Flejes_Plan_Corte fpc
       LEFT JOIN Flejes f ON f.id = fpc.fleje_id
       LEFT JOIN Tipos_Calidad tc ON f.calidad_id = tc.id

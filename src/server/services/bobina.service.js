@@ -18,7 +18,7 @@ export const listarBobinasParaSelectService = async ({ calidadId, ancho }) => {
       FROM Bobinas AS b
       LEFT JOIN Tipos_Calidad AS tc ON b.calidad_id = tc.id
       LEFT JOIN Fabricantes AS f ON b.fabricante_id = f.id
-      WHERE b.calidad_id = ? AND b.ancho = ?
+      WHERE b.calidad_id = ? AND b.ancho = ? AND activa = 1
       ORDER BY tc.nombre, b.concepto ASC
     `;
 

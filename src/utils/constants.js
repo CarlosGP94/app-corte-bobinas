@@ -1,4 +1,6 @@
 // Configuración de bases de datos
+
+// GPACERO
 export const DB_CONFIG = {
   remote: {
     server: 'SQL\\SQLSERVERGP',
@@ -8,6 +10,17 @@ export const DB_CONFIG = {
     password: 'Macero9542',
   },
 };
+
+// PRUEBA
+// export const DB_CONFIG = {
+//   remote: {
+//     server: 'SQL\\SQLSERVERGP',
+//     database: 'tubos',
+//     trusted: true,
+//     user: 'userdb',
+//     password: 'Macero9542',
+//   },
+// };
 
 // Puerto del servidor
 export const SERVER_PORT = 3000;

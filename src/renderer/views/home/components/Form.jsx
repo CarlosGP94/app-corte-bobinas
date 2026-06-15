@@ -286,8 +286,6 @@ const Form = () => {
       const planCalidadId =
         flejes.find((row) => row?.calidad_id != null)?.calidad_id || null;
 
-      console.log('planCalidadId determinado:', plan);
-
       const bobinas = await loadApiRows([['bobinas', 'getAllForSelects']], {
         calidadId: planCalidadId,
         ancho: plan?.ancho_estipulado || null,
@@ -520,9 +518,9 @@ const Form = () => {
           El ancho inicial y final deberia estar entre 1000mm y 6000mm
         </Typography>
         <Typography variant="body2">
-          ¿ Desea continuar de igual forma ?
+          ¿Desea continuar de igual forma?
         </Typography>
-        <Stack gap={2} justifyContent={'flex-end'}>
+        <Stack gap={1} justifyContent={'flex-end'}>
           <Button
             variant="contained"
             size="small"
@@ -838,7 +836,7 @@ const Form = () => {
                   {
                     key: 'bobina',
                     label: 'Bobina',
-                    keys: ['concepto'],
+                    keys: ['bobina_concepto'],
                     render: (row) => readValue(row, ['bobina_concepto'], '-'),
                   },
                   {
@@ -904,6 +902,7 @@ const Form = () => {
             variant="contained"
             type="submit"
             startIcon={<Save />}
+            disabled={flejesPlan.length === 0}
           >
             Guardar corte
           </Button>
